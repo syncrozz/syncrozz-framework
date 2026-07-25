@@ -6,6 +6,16 @@
 
 ## 2. Scope
 
+The principles defined in SSP apply to every project developed under the SYNCROZZ ecosystem, regardless of its size, technology stack, or deployment platform.
+
+This document provides the foundation for all other SYNCROZZ standards, including:
+
+- **SES** — Syncrozz Engineering Standard
+- **SAS** — Syncrozz Architecture Standard
+- **SDC** — Syncrozz Development Convention
+
+All subsequent standards, guidelines, and project-specific decisions shall remain consistent with the principles established in SSP.
+
 ## 3. Core Principles
 
 ### 3.1 Architecture First
