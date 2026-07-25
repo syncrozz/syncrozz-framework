@@ -220,11 +220,32 @@ Continuous refinement keeps the framework relevant and sustainable.
 
 ### 3.10 Continuous Improvement
 
-## 4. Decision Priority
+## 4. Decision Hierarchy
+
+When making decisions within the SYNCROZZ ecosystem, the following order of precedence shall be applied:
+
+1. **SSP** — Syncrozz System Principles
+2. **SES** — Syncrozz Engineering Standard
+3. **SAS** — Syncrozz Architecture Standard
+4. **SDC** — Syncrozz Development Convention
+5. **Project Requirements**
+
+Higher-level standards always take precedence over lower-level standards. Project-specific requirements must never contradict the principles established by SSP.
 
 ## 5. Philosophy
 
-## 6. Version History
+The SYNCROZZ Framework is built upon a simple philosophy:
+
+> **Think in Systems. Build with Standards. Scale with Confidence.**
+
+Every solution should begin with understanding the system, follow established standards throughout development, and be designed to support long-term growth without sacrificing quality or maintainability.
+
+## 6. Revision History
+
+| Version | Date | Description |
+|----------|------|-------------|
+| 1.0 | YYYY-MM-DD | Initial release of Syncrozz System Principles (SSP). |
+
 ## 1. Purpose
 
 The **Syncrozz System Principles (SSP)** establish the fundamental principles that guide every decision within the **SYNCROZZ Framework**.
