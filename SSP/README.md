@@ -33,3 +33,10 @@
 ## 5. Philosophy
 
 ## 6. Version History
+## 1. Purpose
+
+The **Syncrozz System Principles (SSP)** establish the fundamental principles that guide every decision within the **SYNCROZZ Framework**.
+
+These principles define how systems should be designed, developed, maintained, and evolved. They provide a consistent foundation for architecture, engineering practices, coding conventions, and product development across all SYNCROZZ projects.
+
+SSP serves as the highest authority within the framework. When uncertainty or conflicting choices arise, decisions should always be evaluated against these principles before considering implementation details or project-specific preferences.
